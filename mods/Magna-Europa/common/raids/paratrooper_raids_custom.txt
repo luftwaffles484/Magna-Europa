@@ -23,7 +23,8 @@ types = {
 		command_power = 20
 
 		allowed = {
-			always = no
+			has_dlc = "Gotterdammerung"
+			original_tag = GER
 		}
 
 		fire_only_once = yes
@@ -424,7 +425,8 @@ types = {
 		command_power = 20
 
 		allowed = {
-    			always = no
+    			has_dlc = "Peace For Our Time"
+			original_tag = GER
 		}
 
 		fire_only_once = yes
