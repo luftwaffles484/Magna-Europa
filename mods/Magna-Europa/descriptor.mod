@@ -2,7 +2,7 @@ version="1.0.2"
 tags={
 	"Map"
 }
-name="Magna Europa: Reforged"
+name="Magna Europa: Ascension"
 picture="thumbnail.png"
 replace_path="history/countries"
 replace_path="history/states"
@@ -47,4 +47,3 @@ replace_path="common/units"
 replace_path="events"
 replace_path="tests"
 supported_version="1.20.*"
-remote_file_id="3809580289"
